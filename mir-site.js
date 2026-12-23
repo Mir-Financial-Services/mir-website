@@ -128,13 +128,15 @@
             fa: { h: '{f}٪ هدیه بدهید، {r}٪ هدیه بگیرید', p: 'دوستان و خانواده را معرفی کنید: آن‌ها {f}٪ تخفیف برای اولین اظهارنامه می‌گیرند و شما {r}٪ برای اظهارنامه بعدی.', b: 'کدتان را بگیرید', pay: 'شروع آنلاین و پرداخت', paySub: 'اکنون پرداخت کنید، سپس مدارک را در پرتال مشتریان بارگذاری کنید' } };
   var f = function (s) { return fd(s.replace(/\{f\}/g, R.friendPct).replace(/\{r\}/g, R.referrerPct)); };
   var SVC = { 'service-personal-return.html': 'personal-return', 'service-newcomers.html': 'newcomers', 'service-students.html': 'students', 'service-seniors.html': 'seniors', 'service-self-employed.html': 'self-employed', 'service-rental.html': 'rental', 'service-foreign-property.html': 'foreign-property', 'service-missed-years.html': 'missed-years', 'service-hst.html': 'hst', 'service-corporate-tax.html': 'corporate-tax' };
-  var busy = false;
+  var busy = false, tries = 0, lastL = '';
   function place() {
+    if (L() !== lastL) { lastL = L(); tries = 0; }
     if (busy) return; busy = true;
     var t = T[L()];
-    if (R.referralsOn !== false) {
+    if (R.referralsOn !== false && !(window.MIR_CONFIG || {}).hideReferrals && tries < 4) {
       var ft = document.querySelector('footer'), el = document.getElementById('mirRefer');
       if (ft && (!el || el.getAttribute('data-l') !== L() || el.nextElementSibling !== ft)) {
+        tries++; // the page's own renderer can remove the banner; give up after a few tries instead of fighting it (that loop made the footer flicker)
         if (el) el.remove();
         el = document.createElement('section'); el.id = 'mirRefer'; el.setAttribute('data-l', L()); el.setAttribute('aria-label', f(t.h));
         el.style.cssText = 'max-width:1200px;margin:40px auto 0;padding:0 20px';

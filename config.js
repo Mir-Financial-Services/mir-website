@@ -1,5 +1,6 @@
 /* Mir Financial website settings. Edit these values, then reload the page. */
 window.MIR_CONFIG = {
+  hideReferrals: true,
   // WhatsApp number in international format, digits only: +1 (343) 558-5062
   whatsapp: '13435585062',
 
