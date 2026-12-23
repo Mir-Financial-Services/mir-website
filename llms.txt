@@ -1,0 +1,85 @@
+# Mir Financial Services Inc.
+
+> Tax and accounting firm in Ottawa serving clients across Canada, in English and Persian. Personal and corporate tax returns, bookkeeping, payroll, HST and CRA help. Guides below explain Canadian tax rules in plain language with links to official CRA and Ontario sources.
+
+## Guides for business owners and corporations
+
+- [When to register for HST](https://mirfinancialservices.com/guide-hst.html): The $30,000 small supplier rule, and when you must start charging HST.
+- [Do I have to pay tax by instalments?](https://mirfinancialservices.com/guide-instalments.html): The $3,000 test, the four due dates, and when a reminder doesn’t mean you have to pay.
+- [Corporate tax return (T2) deadlines](https://mirfinancialservices.com/guide-corporate.html): When a corporation’s T2 is due, when its tax is due, and why the payment comes first.
+- [Corporate tax rates in Ontario for 2026](https://mirfinancialservices.com/guide-corp-tax-rate.html): The small business rate fell to 11.2% on July 1, 2026. What your corporation pays, and what it means for you.
+- [Does an inactive corporation have to file a T2?](https://mirfinancialservices.com/guide-corp-inactive.html): Yes, every corporation files every year, even with no activity. What a nil return involves and what happens if you skip it.
+- [Took money out of your corporation? The shareholder loan rule](https://mirfinancialservices.com/guide-shareholder-loan.html): Money you take from your company that isn’t salary or a dividend must be repaid within a year after year-end, or it becomes income.
+- [Corporate tax instalments: when your company pays during the year](https://mirfinancialservices.com/guide-corp-instalments.html): If your corporation owes more than $3,000 a year, CRA expects monthly or quarterly instalments. How they work and how to avoid interest.
+- [Salary or dividends: how to pay yourself from your corporation](https://mirfinancialservices.com/guide-salary-dividends.html): The tax is often close. The difference is CPP, RRSP room, child care and benefits. How owners choose, and what changes in Ontario in 2027.
+- [Investing inside your corporation: the $50,000 passive income rule](https://mirfinancialservices.com/guide-passive-income.html): Over $50,000 of investment income inside your company shrinks its small business rate the next year. How the rule works and how owners manage it.
+- [Should I incorporate my business in Canada?](https://mirfinancialservices.com/guide-incorporate.html): Incorporating helps most when you earn more than you need to live on. The real savings, the costs, and the trap to avoid.
+- [Uber, Lyft and delivery drivers: taxes, HST and expenses](https://mirfinancialservices.com/guide-rideshare-delivery.html): Ride-share drivers register for HST from day one; delivery drivers after $30,000. What you can deduct and how to avoid a tax bill surprise.
+
+## Guides for individuals and families
+
+- [Your first tax return in Canada](https://mirfinancialservices.com/guide-newcomers.html): When your tax residency starts, what your first return covers, and how to start your benefits.
+- [Got a letter from CRA? What to do](https://mirfinancialservices.com/guide-cra-letter.html): Most CRA review letters are routine checks. Here’s how to answer one on time.
+- [Filing returns for years you missed](https://mirfinancialservices.com/guide-missed.html): What filing late costs, when it costs nothing, and how to catch up.
+- [Fixing a return you already filed](https://mirfinancialservices.com/guide-change.html): How to correct a return after you get your Notice of Assessment.
+- [Renting out a basement or an Airbnb](https://mirfinancialservices.com/guide-rental.html): How to report rent from part of your home or a short-term rental, and how to split shared costs.
+- [Can’t pay CRA? Payment plans and relief](https://mirfinancialservices.com/guide-relief.html): File on time even if you can’t pay, then ask for a payment plan or relief.
+- [The Ontario Trillium Benefit for renters and owners](https://mirfinancialservices.com/guide-trillium.html): How Ontario renters and homeowners claim the Trillium Benefit on their tax return.
+- [Letting your accountant talk to CRA](https://mirfinancialservices.com/guide-representative.html): How to let your accountant deal with CRA for you, and how to remove that access.
+- [Property and accounts abroad: Form T1135](https://mirfinancialservices.com/guide-foreign.html): When you must file Form T1135, what counts as foreign property, and how foreign income is reported.
+- [Canada Child Benefit 2026–2027: how much you get per child](https://mirfinancialservices.com/guide-ccb.html): Up to $8,157 per child under 6 and $6,883 per child aged 6 to 17. Who gets the full amount, and what stops the payments.
+- [Child benefit for newcomers: when you can apply and how](https://mirfinancialservices.com/guide-ccb-newcomers.html): Permanent residents can apply right away; permit holders after 18 months. The forms, what income to report, and how to keep payments going.
+- [Canada Groceries and Essentials Benefit: the new name for the GST/HST credit](https://mirfinancialservices.com/guide-cgeb.html): Up to $679 for singles, $890 for couples and $234 per child, paid every three months. No application if you file your taxes.
+- [Canada Workers Benefit 2026: extra money for low-income workers](https://mirfinancialservices.com/guide-cwb.html): Up to $1,665 for singles and $2,869 for families in 2026, claimed on your return. Who qualifies and who usually misses it.
+- [Canadian Dental Care Plan: who qualifies in 2026](https://mirfinancialservices.com/guide-dental-plan.html): No private dental insurance and family income under $90,000. How tax filing decides your eligibility and what you may still pay.
+- [Do I need to file a tax return with no income in Canada?](https://mirfinancialservices.com/guide-file-no-income.html): Yes, file anyway. With no income you usually owe nothing, but most benefits are paid only to people who file.
+- [Tax deadline 2027: when to file your 2026 return in Canada](https://mirfinancialservices.com/guide-deadline-2027.html): April 30, 2027 to file and pay for most people; June 15 to file if self-employed, but payment is still due April 30.
+- [Is this call or text really from CRA? How to spot a tax scam](https://mirfinancialservices.com/guide-cra-scams.html): The CRA never asks for e-transfers, crypto or gift cards, and never threatens arrest. Signs of a scam and what to do if you’re caught.
+- [How much can I earn before paying tax in Canada? 2026 rates explained](https://mirfinancialservices.com/guide-tax-brackets.html): You can earn $16,452 federally before tax in 2026; the first bracket is taxed at 14%. How brackets really work and why refunds change.
+- [Medical expense tax credit 2026: what you can claim](https://mirfinancialservices.com/guide-medical-expenses.html): Claim what you paid above the lesser of 3% of net income or $2,890. What counts, whose costs you can add, and who in the couple should claim.
+- [Disability tax credit: who qualifies and how much it is worth](https://mirfinancialservices.com/guide-disability-credit.html): Worth up to $10,341 federally in 2026, plus up to $6,032 for children. How to apply, who qualifies, and how to claim back up to 10 years.
+- [Can I claim my parents on my taxes? The Canada caregiver credit](https://mirfinancialservices.com/guide-caregiver-parents.html): Up to $8,773 for a dependant parent with an infirmity in 2026. When healthy parents, parents abroad and medical bills count.
+- [Child care expenses: daycare, camps and babysitters on your taxes](https://mirfinancialservices.com/guide-child-care.html): Up to $8,000 per child under 7 and $5,000 for ages 7 to 16. Which parent claims, what counts, and the receipts you need.
+- [Tuition tax credit: how students and parents use it](https://mirfinancialservices.com/guide-tuition-students.html): Tuition on your T2202 lowers your tax now or later; up to $5,000 can go to a parent. What international students should know.
+- [Moving expenses: can I deduct my move?](https://mirfinancialservices.com/guide-moving-expenses.html): Deductible if you moved at least 40 km closer to a new job or full-time studies. What counts and why a move to Canada usually doesn’t.
+- [Working from home in 2026: can employees deduct home office costs?](https://mirfinancialservices.com/guide-home-office.html): Only the detailed method works for 2026, with a T2200 signed by your employer. Who qualifies and what share of rent and bills you can claim.
+- [Old Age Security for immigrants: how many years do you need?](https://mirfinancialservices.com/guide-oas-newcomers.html): Ten years in Canada after 18 for a partial pension, 40 for full. How years abroad count, and the 2026 clawback threshold of $95,323.
+- [TFSA limit 2026: how much room do you have?](https://mirfinancialservices.com/guide-tfsa.html): The 2026 limit is $7,000. Room for newcomers starts the year they arrive, and over-contributing costs 1% a month.
+- [RRSP limit 2026 and how much tax a contribution saves](https://mirfinancialservices.com/guide-rrsp.html): 18% of last year’s earned income, up to $33,810 for 2026. How much tax it saves, why newcomers start a year later, and RRSP versus TFSA.
+- [First Home Savings Account (FHSA): $8,000 a year toward your first home](https://mirfinancialservices.com/guide-fhsa.html): Up to $8,000 a year and $40,000 in total, deductible going in and tax-free coming out for a first home. Who qualifies, including newcomers.
+- [Home Buyers’ Plan: borrow up to $60,000 from your RRSP](https://mirfinancialservices.com/guide-home-buyers-plan.html): Withdraw up to $60,000 tax-free for a first home, $120,000 per couple, and repay over 15 years. When repayments start and the 90-day rule.
+- [First-time home buyers’ GST rebate: up to $50,000 on a new home](https://mirfinancialservices.com/guide-first-home-gst.html): Up to $50,000 back on a new home up to $1 million, law since March 2026. Who qualifies and how to apply if the builder doesn’t credit it.
+- [Buying your first home in Canada: every tax break in one place](https://mirfinancialservices.com/guide-first-home-all.html): FHSA, the Home Buyers’ Plan, the GST rebate on new homes and the $10,000 home buyers’ amount, and the order to use them.
+- [When do you become a tax resident of Canada?](https://mirfinancialservices.com/guide-tax-residency.html): Residency starts when you set up real ties here, like a home or family, not when you get PR. What income Canada taxes in your first year.
+- [Property you owned before moving to Canada: the arrival value rule](https://mirfinancialservices.com/guide-property-before-arrival.html): Canada taxes only the gain after you arrived; your cost is the value on your arrival date. How to document it and when T1135 applies.
+- [Renting out an apartment in Iran: how to report it in Canada](https://mirfinancialservices.com/guide-rental-abroad.html): Rent from a property abroad is taxable in Canada. How to convert it, what to deduct, the foreign tax credit, and when T1135 applies.
+- [Selling property in Iran as a Canadian resident: capital gains explained](https://mirfinancialservices.com/guide-sell-property-abroad.html): Half the gain since you arrived, in Canadian dollars, is taxable. How to set your cost, when the home exemption helps, and the foreign tax credit.
+- [Inheritance from Iran or abroad: is it taxable in Canada?](https://mirfinancialservices.com/guide-inheritance-abroad.html): No inheritance tax in Canada. Your cost is the value when you inherit, income afterwards is taxable, and T1135 or T1142 may apply.
+- [Money from parents abroad: is a gift taxable in Canada?](https://mirfinancialservices.com/guide-money-from-family.html): Gifts from family aren’t taxed in Canada and have no limit. What to keep for your bank, and when a gift kept abroad needs T1135.
+- [Foreign income and the foreign tax credit: avoid paying tax twice](https://mirfinancialservices.com/guide-foreign-income.html): Residents report world income in Canadian dollars and use the foreign tax credit to avoid double tax. Canada has no tax treaty with Iran.
+- [International students in Canada: do you need to file taxes?](https://mirfinancialservices.com/guide-international-students.html): Most international students are tax residents and should file to get the groceries benefit, Trillium and tuition carry-forward.
+
+## Services
+
+- [Personal tax return](https://mirfinancialservices.com/service-personal-return.html): Your T1 prepared and e-filed, with every credit checked first.
+- [Newcomer first return](https://mirfinancialservices.com/service-newcomers.html): Your first Canadian return, and the benefits it starts.
+- [Student return](https://mirfinancialservices.com/service-students.html): Tuition credits used well, now or later.
+- [Seniors and pensions](https://mirfinancialservices.com/service-seniors.html): Pension splitting, the age amount and OAS, planned together.
+- [Self-employed and gig work](https://mirfinancialservices.com/service-self-employed.html): Business income and every expense you can claim.
+- [Rental and Airbnb income](https://mirfinancialservices.com/service-rental.html): A basement unit or a whole property, reported right.
+- [Foreign income and property](https://mirfinancialservices.com/service-foreign-property.html): Property and accounts abroad, reported correctly.
+- [Monthly bookkeeping](https://mirfinancialservices.com/service-bookkeeping.html): Clean books every month, ready for tax time.
+- [Payroll](https://mirfinancialservices.com/service-payroll.html): Pay your team on time, with every deduction sent to CRA.
+- [HST registration and returns](https://mirfinancialservices.com/service-hst.html): Register at the right time and claim every input tax credit.
+- [Corporate tax return (T2)](https://mirfinancialservices.com/service-corporate-tax.html): Your T2 filed on time, with tax planned before year-end.
+- [Owner pay and incorporation planning](https://mirfinancialservices.com/service-owner-pay.html): Salary, dividends or incorporating, decided with real numbers.
+- [CRA letters and reviews](https://mirfinancialservices.com/service-cra-letters.html): A CRA letter answered calmly, completely and on time.
+- [Missed years](https://mirfinancialservices.com/service-missed-years.html): Catch up on unfiled returns and restart your benefits.
+- [Free second opinion](https://mirfinancialservices.com/service-second-opinion.html): Had your taxes done by another accountant, a tax shop or software? Amir checks what was filed, free, and tells you what was missed.
+- [Owing CRA: payment plans and relief](https://mirfinancialservices.com/service-owe-cra.html): A plan you can afford, and less interest where the rules allow.
+
+## Contact
+
+- [Book a free tax review](https://mirfinancialservices.com/contact.html)
+- Phone: (613) 796-7030
+- Address: 499 Preston St, Ottawa, ON
