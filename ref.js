@@ -86,6 +86,6 @@
     if (saved && saved.code) lookup(saved.code).then(function (a) { if (!a) clear(); }, function () {});
   }
   paint();
-  new MutationObserver(function () { paint(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  var _rl = document.documentElement.lang; new MutationObserver(function () { if (document.documentElement.lang === _rl) return; _rl = document.documentElement.lang; paint(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   window.MIR_REF = { get: function () { var r = get(); return r ? { code: r.code, name: r.name, handle: r.handle, pct: r.pct, firstSeen: r.firstSeen, src: r.src } : null; }, apply: apply, clear: clear, lookup: lookup, clean: clean, T: T };
 })();

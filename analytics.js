@@ -195,7 +195,7 @@
   if (CTX.page_type === 'checkout') push('begin_checkout', { item_id: (location.search.match(/[?&](?:s|service)=([a-z0-9-]+)/i) || [])[1] });
 
   // language changes in place: update the banner and the page language for later events
-  new MutationObserver(function () { CTX.page_lang = lang(); W.dataLayer.push({ page_lang: CTX.page_lang }); draw(); }).observe(D.documentElement, { attributes: true, attributeFilter: ['lang', 'dir'] });
+  new MutationObserver(function () { if (lang() === CTX.page_lang) return; CTX.page_lang = lang(); W.dataLayer.push({ page_lang: CTX.page_lang }); draw(); }).observe(D.documentElement, { attributes: true, attributeFilter: ['lang', 'dir'] });
 
   // "Cookie settings" links anywhere on the site
   D.addEventListener('click', function (e) { var c = e.target.closest && e.target.closest('[data-cookie-settings]'); if (c) { e.preventDefault(); try { localStorage.removeItem(KEY); } catch (x) {} banner(); } });

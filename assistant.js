@@ -362,6 +362,6 @@
   function append(el) { var logEl = panel && panel.querySelector('#mira-log'); if (!logEl) return; logEl.appendChild(el); logEl.scrollTop = logEl.scrollHeight; }
 
   /* ---------- language changes ---------- */
-  new MutationObserver(function () { renderDock(); if (panel) showPanel(mode); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  var lastL = L(); new MutationObserver(function () { if (L() === lastL) return; lastL = L(); renderDock(); if (panel) showPanel(mode); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel && panel.contains(document.activeElement)) close(); });
 })();
