@@ -63,7 +63,7 @@
     html.style.setProperty('--ref-label', '"' + t.badge.replace('{p}', fd(r.pct)).replace('{c}', r.code).replace(/"/g, '') + '"');
     if (hidden) { if (bar) { bar.remove(); bar = null; } return; }
     var who = r.handle ? '@' + r.handle.replace(/^@/, '') : r.name;
-    var go = '<a href="checkout.html" style="flex:0 0 auto;background:#2FBF8F;color:#062B1F;text-decoration:none;border-radius:10px;padding:10px 12px;font-weight:600;font-size:14px;min-height:40px;display:inline-flex;align-items:center">' + esc(t.start) + '</a>';
+    var go = '<a href="https://portal.mirfinancialservices.com/checkout.html" style="flex:0 0 auto;background:#2FBF8F;color:#062B1F;text-decoration:none;border-radius:10px;padding:10px 12px;font-weight:600;font-size:14px;min-height:40px;display:inline-flex;align-items:center">' + esc(t.start) + '</a>';
     var inner = r.type === 'referral'
       ? '<div style="flex:1;min-width:0"><b>' + esc(t.ref.replace('{n}', String(r.name || '').split(' ')[0]).replace('{p}', fd(r.pct))) + '</b><small>' + esc(t.refSub) + ' · <a href="refer.html" style="color:#9CC3FF">' + esc(t.terms) + '</a></small></div>' + (/checkout/.test(location.pathname) ? '' : go)
       : '<span class="tag">' + esc(r.code) + '</span><div style="flex:1;min-width:0"><b>' + esc(t.applied.replace('{c}', r.code).replace('{p}', fd(r.pct))) + '</b>' +

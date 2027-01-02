@@ -61,12 +61,20 @@ window.MIR_CONFIG = {
 
 /* Live on GitHub Pages: enquiries, tool results, service requests, newsletter sign-ups and chats go to the
    Mir portal (portal.mirfinancialservices.com), which saves them to the Inbox and Contacts, emails a notice to
-   info@mirfinancialservices.com and starts the follow-up automations. Online pay, portals and referrals stay hidden for now. */
+   info@mirfinancialservices.com and starts the follow-up automations. Portals and referrals stay hidden for now; online payment runs on the portal's checkout. */
 (function () {
   var EP = window.MIR_CONFIG.reportEndpoint;
-  try { var st = document.createElement('style'); st.textContent = 'a[href^="checkout.html"],a[href^="client.html"],a[href^="portal.html"],a[href^="refer.html"],a[href^="reports.html"],#mirRefer{display:none!important}'; (document.head || document.documentElement).appendChild(st); } catch (e) {}
+  try { var st = document.createElement('style'); st.textContent = 'a[href^="client.html"],a[href^="portal.html"],a[href^="refer.html"],a[href^="reports.html"],#mirRefer{display:none!important}'; (document.head || document.documentElement).appendChild(st); } catch (e) {}
   // Sent as plain text so the browser delivers it straight to the portal (the portal reads it as JSON).
   function post(body) { try { return _fetch(EP, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: body, keepalive: true, mode: 'cors' }); } catch (e) { return Promise.resolve(new Response('{}')); } }
+  // Checkout runs on the portal's address, which can't see this site's saved language or promo code: pass them in the link.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="https://portal.mirfinancialservices.com/checkout.html"]') : null; if (!a) return;
+    try { var u = new URL(a.href), r = window.MIR_REF && window.MIR_REF.get && window.MIR_REF.get();
+      if (r && r.code && !u.searchParams.get('code')) u.searchParams.set('code', r.code);
+      if (localStorage.getItem('mirLang') === 'fa') u.searchParams.set('lang', 'fa');
+      a.href = u.toString(); } catch (x) {}
+  }, true);
   var _fetch = window.fetch.bind(window);
   window.fetch = function (u, o) { if (u === EP && o && typeof o.body === 'string') return post(o.body); return _fetch(u, o); };
   if (navigator.sendBeacon) { var _b = navigator.sendBeacon.bind(navigator); navigator.sendBeacon = function (u, d) { if (u === EP) { if (d && d.text) { d.text().then(function (t) { _b(EP, new Blob([t], { type: 'text/plain;charset=UTF-8' })); }); return true; } if (typeof d === 'string') return _b(EP, new Blob([d], { type: 'text/plain;charset=UTF-8' })); } return _b(u, d); }; }
