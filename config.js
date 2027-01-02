@@ -15,7 +15,7 @@ window.MIR_CONFIG = {
   // When the site is hosted with the functions in /netlify/functions, set these to
   // '/.netlify/functions/chat' and '/.netlify/functions/report'.
   chatEndpoint: '',
-  reportEndpoint: 'https://formspree.io/f/moeqwdvl',
+  reportEndpoint: 'https://portal.mirfinancialservices.com/.netlify/functions/report',
   // Anonymous page statistics for the portal (Netlify: '/.netlify/functions/track'). Empty = this browser only.
   trackEndpoint: '',
   // Client portal (client.html). Netlify: '/.netlify/functions/client'. Empty = preview with sample data.
@@ -56,24 +56,15 @@ window.MIR_CONFIG = {
   taxRates: { ON: 13, NS: 14, NB: 15, NL: 15, PE: 15, QC: 5, MB: 5, SK: 5, AB: 5, BC: 5, YT: 5, NT: 5, NU: 5 }
 };
 
-/* Live on GitHub Pages: enquiries go to Mir's Formspree inbox as plain fields; online pay, portals and referrals stay hidden until hosting moves. */
+/* Live on GitHub Pages: enquiries, tool results, service requests, newsletter sign-ups and chats go to the
+   Mir portal (portal.mirfinancialservices.com), which saves them to the Inbox and Contacts, emails a notice to
+   info@mirfinancialservices.com and starts the follow-up automations. Online pay, portals and referrals stay hidden for now. */
 (function () {
   var EP = window.MIR_CONFIG.reportEndpoint;
   try { var st = document.createElement('style'); st.textContent = 'a[href^="checkout.html"],a[href^="client.html"],a[href^="portal.html"],a[href^="refer.html"],a[href^="reports.html"],#mirRefer{display:none!important}'; (document.head || document.documentElement).appendChild(st); } catch (e) {}
-  function flat(raw) {
-    var r; try { r = JSON.parse(raw); } catch (e) { return null; }
-    var ld = r.lead || r.contact || {}, rq = r.request || {};
-    var email = ld.email || r.email || '';
-    if (!email) return null; // chats with no contact details are not sent
-    var ev = (r.events || []).map(function (x) { return (x.text || '') + (x.lines && x.lines.length ? ': ' + x.lines.join(' / ') : ''); }).filter(Boolean);
-    var kind = rq.mode === 'question' ? 'Question' : (r.kind || r.notify || 'Enquiry');
-    return { _subject: 'Website: ' + kind + (rq.service || ld.service ? ' · ' + (rq.service || ld.service) : '') + ' · ' + (ld.name || ''),
-      name: ld.name || '', email: email, _replyto: email, phone_or_whatsapp: ld.whatsapp || ld.phone || '', language: ld.language || '',
-      type: kind, service: rq.service || ld.service || '', price_shown: rq.price || '', message: rq.message || '', promo_code: rq.promo || '',
-      page: r.page || '', site_language: r.siteLanguage || '', marketing_consent: (rq.consent || ld.consent) ? 'yes' : 'no', details: ev.join('\n').slice(0, 4000) };
-  }
-  function send(raw) { var f = flat(raw); if (!f) return; return _fetch(EP, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(f), keepalive: true }); }
+  // Sent as plain text so the browser delivers it straight to the portal (the portal reads it as JSON).
+  function post(body) { try { return _fetch(EP, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: body, keepalive: true, mode: 'cors' }); } catch (e) { return Promise.resolve(new Response('{}')); } }
   var _fetch = window.fetch.bind(window);
-  window.fetch = function (u, o) { if (u === EP && o && typeof o.body === 'string') { return send(o.body) || Promise.resolve(new Response('{}')); } return _fetch(u, o); };
-  if (navigator.sendBeacon) { var _b = navigator.sendBeacon.bind(navigator); navigator.sendBeacon = function (u, d) { if (u === EP) { if (d && d.text) d.text().then(send); else if (typeof d === 'string') send(d); return true; } return _b(u, d); }; }
+  window.fetch = function (u, o) { if (u === EP && o && typeof o.body === 'string') return post(o.body); return _fetch(u, o); };
+  if (navigator.sendBeacon) { var _b = navigator.sendBeacon.bind(navigator); navigator.sendBeacon = function (u, d) { if (u === EP) { if (d && d.text) { d.text().then(function (t) { _b(EP, new Blob([t], { type: 'text/plain;charset=UTF-8' })); }); return true; } if (typeof d === 'string') return _b(EP, new Blob([d], { type: 'text/plain;charset=UTF-8' })); } return _b(u, d); }; }
 })();
