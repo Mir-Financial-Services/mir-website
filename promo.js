@@ -124,7 +124,7 @@
     f = { code: code, name: String(name || '').trim() || email.split('@')[0], email: email, createdAt: new Date().toISOString(), rewards: 0, earned: 0, friends: [], active: true };
     all.push(f); saveReferrers(all); return f;
   }
-  function link(code) { var base = CFG.siteUrl ? CFG.siteUrl.replace(/\/$/, '') + '/' : location.href.replace(/[^/]*([?#].*)?$/, ''); return base + 'checkout.html?code=' + encodeURIComponent(code); }
+  function link(code) { var base = CFG.siteUrl ? CFG.siteUrl.replace(/\/$/, '') + '/' : location.href.replace(/[^/]*([?#].*)?$/, ''); return 'https://portal.mirfinancialservices.com/checkout.html?code=' + encodeURIComponent(code); }
 
   /* ---------- finishing a paid order (preview; the server does the same in its webhook) ---------- */
   function complete(order) {
