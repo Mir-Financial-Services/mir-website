@@ -13,18 +13,18 @@
   var PROV = { ON: 'Ontario', QC: 'Quebec', BC: 'British Columbia', AB: 'Alberta', MB: 'Manitoba', SK: 'Saskatchewan', NS: 'Nova Scotia', NB: 'New Brunswick', NL: 'Newfoundland and Labrador', PE: 'Prince Edward Island', YT: 'Yukon', NT: 'Northwest Territories', NU: 'Nunavut' };
 
   // Services that can be bought online at a fixed price. Everything else starts with a free review.
-  // Personal returns: one price that grows with what's in the return (Amir's pricing: $150 base, $50 per extra schedule).
+  // Personal returns: one price that grows with what's in the return (final pricing: $119 base, +$59 for each business or rental).
   // Business services keep fixed prices. Everything else starts with a free review.
   var CATALOG = [
-    { id: 'personal', sec: 'ind', svc: 'personal-return', price: 150, en: 'Personal tax return', fa: 'اظهارنامه مالیات شخصی', enD: 'Your return with T4, T4A, T5 and other slips, and every credit and benefit checked', faD: 'اظهارنامه شما با T4، T4A، T5 و برگه‌های دیگر، با بررسی همه اعتبارها و مزایا' },
+    { id: 'personal', sec: 'ind', svc: 'personal-return', price: 119, en: 'Personal tax return', fa: 'اظهارنامه مالیات شخصی', enD: 'Your return with T4, T4A, T5 and other slips, and every credit and benefit checked', faD: 'اظهارنامه شما با T4، T4A، T5 و برگه‌های دیگر، با بررسی همه اعتبارها و مزایا' },
     { id: 'hst', sec: 'biz', svc: 'hst', price: 149, en: 'HST return', fa: 'اظهارنامه HST', enD: 'One GST/HST return', faD: 'یک اظهارنامه GST/HST' },
-    { id: 't2nil', sec: 'biz', svc: 'corporate-tax', price: 299, en: 'Corporate return, no activity', fa: 'اظهارنامه شرکت بدون فعالیت', enD: 'Nil T2 for an inactive corporation', faD: 'T2 صفر برای شرکت غیرفعال' },
-    { id: 't2', sec: 'biz', svc: 'corporate-tax', price: 1250, en: 'Corporate return (T2)', fa: 'اظهارنامه شرکت (T2)', enD: 'Active small corporation, financial statements included', faD: 'شرکت کوچک فعال، همراه صورت‌های مالی' }
+    { id: 't2nil', sec: 'biz', svc: 'corporate-tax', price: 499, en: 'Corporate return, no activity', fa: 'اظهارنامه شرکت بدون فعالیت', enD: 'Nil T2 for an inactive corporation', faD: 'T2 صفر برای شرکت غیرفعال' },
+    { id: 't2', sec: 'biz', svc: 'corporate-tax', price: 999, en: 'Corporate return (T2)', fa: 'اظهارنامه شرکت (T2)', enD: 'Active small corporation, financial statements included', faD: 'شرکت کوچک فعال، همراه صورت‌های مالی' }
   ];
-  // What's in the return. Each extra schedule adds $50.
+  // What's in the return. A business or a rental adds $59; other schedules as priced below.
   var ADDONS = [
-    { id: 'self', price: 50, qty: true, for: 'ind', en: 'Self-employment, Uber or a side business', fa: 'خوداشتغالی، اوبر یا کسب‌وکار جانبی', enD: '+$50 for each business (T2125)', faD: '۵۰+ دلار برای هر کسب‌وکار (T2125)' },
-    { id: 'rental', price: 50, qty: true, for: 'ind', en: 'Rental property', fa: 'ملک اجاره‌ای', enD: '+$50 for each property (T776)', faD: '۵۰+ دلار برای هر ملک (T776)' },
+    { id: 'self', price: 59, qty: true, for: 'ind', en: 'Self-employment, Uber or a side business', fa: 'خوداشتغالی، اوبر یا کسب‌وکار جانبی', enD: '+$59 for each business (T2125)', faD: '۵۹+ دلار برای هر کسب‌وکار (T2125)' },
+    { id: 'rental', price: 59, qty: true, for: 'ind', en: 'Rental property', fa: 'ملک اجاره‌ای', enD: '+$59 for each property (T776)', faD: '۵۹+ دلار برای هر ملک (T776)' },
     { id: 'capgains', price: 50, for: 'ind', en: 'Sold shares, crypto or property', fa: 'فروش سهام، رمزارز یا ملک', enD: 'Capital gains or losses (Schedule 3)', faD: 'سود یا زیان سرمایه (جدول ۳)' },
     { id: 't1135', price: 50, for: 'ind', en: 'Property or accounts abroad over $100,000', fa: 'دارایی یا حساب خارج بیش از ۱۰۰٬۰۰۰ دلار', enD: 'Foreign property form (T1135)', faD: 'فرم دارایی خارجی (T1135)' },
     { id: 'spouse', price: 100, for: 'ind', en: 'Add my spouse’s or partner’s return', fa: 'افزودن اظهارنامه همسرم', enD: 'A second return, filed together with yours', faD: 'اظهارنامه دوم، همراه با اظهارنامه شما' },

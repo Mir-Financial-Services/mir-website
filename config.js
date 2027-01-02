@@ -18,6 +18,9 @@ window.MIR_CONFIG = {
   reportEndpoint: 'https://portal.mirfinancialservices.com/.netlify/functions/report',
   // Anonymous page statistics for the portal (Netlify: '/.netlify/functions/track'). Empty = this browser only.
   trackEndpoint: '',
+  // Google Tag Manager container, e.g. 'GTM-ABC1234'. Empty = no Google Analytics and no cookie banner.
+  // Analytics only runs after a visitor chooses "Allow" in the banner (analytics.js).
+  gtmId: 'GTM-WRXFFFLF',
   // Client portal (client.html). Netlify: '/.netlify/functions/client'. Empty = preview with sample data.
   clientEndpoint: '',
   // Social videos and posts on the Guides pages. Netlify: '/.netlify/functions/social'. Empty = items saved in the admin portal preview.
